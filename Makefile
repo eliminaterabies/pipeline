@@ -1,7 +1,7 @@
 ## This is the TZ new_pipeline:
 ## https://github.com/eliminaterabies/rabiesTZ.git
 
-Sources += Makefile README.md TODO.md
+Sources = Makefile README.md TODO.md .gitignore
 
 ######################################################################
 
