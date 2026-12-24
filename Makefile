@@ -1,5 +1,5 @@
-## This is the TZ new_pipeline:
-## https://github.com/eliminaterabies/rabiesTZ.git
+## This is WZ's Tanzania data pipeline repo
+## https://github.com/eliminaterabies/pipeline
 
 Sources = Makefile README.md TODO.md .gitignore
 
